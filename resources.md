@@ -1,0 +1,1 @@
+https://github.com/abdulgidcoder/vite-file-include
